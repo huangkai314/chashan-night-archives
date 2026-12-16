@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#191e19"><title>回忆录 · 茶山夜档</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='5' fill='%23243830'/%3E%3Cpath d='M8 9Q14 8 20 12Q26 8 32 9V29Q26 28 20 32Q14 28 8 29ZM20 12V32' stroke='%23e4c897' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="book.css"><script defer src="scenes.js"></script><script defer src="book.js"></script>
+</head>
+<body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+<symbol id="book" viewBox="0 0 32 32"><path d="M16 10Q11 6 2 7V25Q10 24 16 28Q22 24 30 25V7Q21 6 16 10V28M6 3Q13 3 16 7Q20 3 26 3M6 12Q10 12 12 13M6 16Q10 16 12 17M20 13Q24 12 26 12M20 17Q24 16 26 16"/></symbol>
+<symbol id="help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M9 9a3 3 0 1 1 4.5 2.6Q12 12.4 12 14m0 2.6v.35"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+<symbol id="lock" viewBox="0 0 24 24"><rect x="5.5" y="10" width="13" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+<symbol id="chev" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="tick" viewBox="0 0 24 24"><path d="m5 12 5 5 10-11"/></symbol>
+<symbol id="mark" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4Z"/></symbol>
+<symbol id="edit" viewBox="0 0 24 24"><path d="m4 15-1 6 6-1 12-12-5-5ZM13 6l5 5"/></symbol>
+</defs></svg>
+<header><div class="brand"><svg><use href="#book"/></svg>茶山夜档<span>温州医科大学</span></div><nav><button id="add"><svg><use href="#plus"/></svg>收录场景</button><button id="helpBtn" title="回忆录说明" aria-label="回忆录说明"><svg><use href="#help"/></svg></button></nav></header>
+<main>
+<div class="spread">
+<div class="binding" aria-hidden="true"></div><div class="ribbon" aria-hidden="true"></div>
+<section class="page left" aria-label="场景目录">
+<h1><img src="assets/title.webp" alt="回忆录"><span aria-hidden="true">茶<br>山</span></h1>
+<div class="ornament" aria-hidden="true">MEMOIRS</div>
+<div class="listHead"><b>场景目录</b><span id="progress"></span></div>
+<div id="contents"></div>
+<img class="campus" alt="" src="assets/campus.webp">
+</section>
+<section class="page right" aria-labelledby="title">
+<div id="detail">
+<a class="picture" id="photoLink" tabindex="-1" aria-label="进入当前场景"><img id="photo" alt=""><span id="time"></span></a>
+<div class="meta"><span id="sequence"></span><span class="place"><svg><use href="#pin"/></svg><span id="place"></span></span></div>
+<div class="heading"><h2 id="title" aria-live="polite"></h2><button id="editBtn" aria-label="编辑场景" title="编辑场景"><svg><use href="#edit"/></svg></button></div>
+<p id="story"></p>
+<div class="action"><a id="enter" class="primary"><span id="cta"></span><svg><use href="#arrow"/></svg></a><button id="markBtn"><span class="box"><svg><use href="#tick"/></svg></span><span id="markLabel"></span></button></div>
+</div>
+</section>
+</div>
+</main>
+<footer><div id="local"><svg><use href="#mark"/></svg><span id="notice">进度保存在本机浏览器</span></div><div class="paging"><button id="prev" aria-label="上一篇"><svg><use href="#chev"/></svg></button><span id="current"></span><i></i><span id="total"></span><button id="next" aria-label="下一篇"><svg><use href="#chev"/></svg></button></div><div id="folio">CHASHAN &nbsp; / &nbsp; NIGHT ARCHIVE</div></footer>
+<dialog id="info" aria-labelledby="instructions"><form method="dialog"><button class="close" aria-label="关闭">×</button><h2 id="instructions">关于回忆录</h2><p>点击目录切换篇章，再点照片或「进入场景」前往故事。也可以用键盘 ← → 翻页。</p><p>只统计已有网址的场景。打开链接会记为「已翻阅」，在本站《第八层》达成任一结局即自动完成。其他网站的进度不会自动同步，回来后可手动勾选「标记完成」。</p><p>收录内容与进度保存在当前浏览器。更换设备、网址来源或清除站点数据后，记录不会跟随。取消手动标记不影响游戏存档。</p><button class="primary">合上说明</button></form></dialog>
+<dialog id="editor" aria-labelledby="editorTitle"><form id="form"><button class="close" type="button" aria-label="关闭">×</button><h2 id="editorTitle">收录场景</h2><label>场景名<input name="name" required maxlength="20" placeholder="给这段回忆起个名字"></label><label>场景网址<input type="url" name="url" required placeholder="https://…" autocomplete="off"></label><label>地点（可选）<input name="location" maxlength="16" placeholder="茶山校区"></label><label>引言（可选）<textarea name="intro" rows="2" maxlength="56" placeholder="这一页，记下了什么？"></textarea></label><p id="message" role="status"></p><div class="row"><button type="button" id="remove">移除此页</button><button type="submit" class="primary">保存到回忆录</button></div></form></dialog>
+<dialog id="confirm"><h2>移除这段回忆？</h2><p>将清除本页的自定义内容及回忆录标记，游戏存档不受影响。</p><form method="dialog" class="row"><button value="cancel" autofocus>取消</button><button value="remove" class="primary">确认移除</button></form></dialog>
+</body></html>
