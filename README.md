@@ -1,20 +1,57 @@
-# 茶山夜档
+[![茶山夜档 · Chashan Night Archives，点击打开回忆录](images/cover.jpg)](https://huangkai314.github.io/chashan-night-archives/)
 
-一部以茶山校园为背景的虚构互动故事集。夜深了，翻开回忆录，选一页开始。
+<h1 align="center">茶山夜档 · Chashan Night Archives</h1>
 
-**[打开回忆录](https://huangkai314.github.io/wmu-eighth-floor/)**　·　[直接进入《第八层 · 空名册》](https://huangkai314.github.io/wmu-eighth-floor/v4/)　·　[旧版留档](https://huangkai314.github.io/wmu-eighth-floor/legacy/)
+<p align="center">
+  <strong><a href="https://huangkai314.github.io/chashan-night-archives/">翻开回忆录</a></strong>　 · 　<a href="https://huangkai314.github.io/chashan-night-archives/v4/?from=memoir">进入第一篇</a>　 · 　<a href="#english">English</a>
+</p>
 
-## 第一篇　《第八层 · 空名册》
+**23:58，茶山校区图书馆。** 闭馆广播响过，你按下了一楼。电梯却停在了不存在的第八层。门外传来两声轻敲。你还记得那个暗号吗？
 
-闭馆广播响过，电梯停在了不存在的第八层。门外传来两声轻敲。你还记得那个暗号吗？
+《茶山夜档》是一部原创校园悬疑解谜故事集。从回忆录选一页，走进一个夜晚。第一篇采用第一人称视角，支持电脑和手机浏览器，游戏语言为简体中文。
 
-V4.3 加入了可以跳过的故事序章，保留三档难度与四个结局。建议第一次游玩时从回忆录进入，方便在标题页或结局页返回目录。
+> **第一次值夜班？** 建议选择「轻恐」，勾选「减少闪光与晃动」，并调低音量。轻恐仍有追逐和突发音效。只想看看故事目录，可以先打开回忆录，游戏不会自动开始。
 
-## 回忆录
+## 夜档目录
 
-- 点击目录翻页，点击照片或「进入场景」打开对应故事。电脑上也可用左右方向键翻页。
-- 《第八层》达成任一结局后会自动记为完成。「雨夜来电」与「最后一排」为预留篇章，尚未开放。
-- 「收录场景」可在自己的浏览器里添加网址。外站进度需手动标记，个人收录不会改动公共目录。
-- 存档和完成记录保存在当前浏览器。清除站点数据会丢失记录，设备之间不会自动同步。
+| 编号 | 篇章 | 地点 | 开放情况 |
+| :-- | :-- | :-- | :-- |
+| 01 | [第八层 · 空名册](https://huangkai314.github.io/chashan-night-archives/v4/?from=memoir) | 图书馆 | 已开放 · V4.3 · 四个结局 |
+| 02 | 雨夜来电 | 值班室 | 预留篇章 |
+| 03 | 最后一排 | 通宵自习室 | 预留篇章 |
 
-故事中的人物、事件和校舍布局均属虚构。
+[![回忆录实机画面，左页为场景目录，右页为场景照片和入口](images/memoir.jpg)](https://huangkai314.github.io/chashan-night-archives/)
+
+### 怎样留下通关记录？
+
+从回忆录进入第一篇，达成任一结局后，点「回到回忆录」就能看到「已完成」。重玩可以继续收集其余结局。游戏在关键节点自动保存，回到标题页可选「继续游戏」。
+
+进度跟随当前设备和浏览器。清除站点数据会一并清除存档。通过「收录场景」添加的网址只保存在自己的浏览器里，外站的完成情况需要手动勾选。
+
+<details>
+<summary><strong>电脑与手机操作</strong></summary>
+
+| 操作 | 电脑 | 手机 |
+| :-- | :-- | :-- |
+| 移动与奔跑 | `W` `A` `S` `D`，按住 `Shift` 奔跑 | 左侧摇杆，推到底奔跑 |
+| 环顾 | 鼠标或方向键 | 在右侧滑动 |
+| 互动 | `E` 或单击 | 点物品提示或互动按钮 |
+| 手电 | `F` | 点手电按钮 |
+| 地图与笔记 | `Tab` | 点右上角的笔记按钮 |
+| 暂停 | `Esc` 或 `P` | 点暂停按钮 |
+
+手机横屏时视野更宽。暂停后可以更改难度。
+
+</details>
+
+## English
+
+*Every campus has its secrets. Some are only filed after dark.*
+
+**Chashan Night Archives** is a collection of fictional campus mysteries. In the first story, *The Eighth Floor*, the library closes at 11:58 p.m. You press the button for the ground floor. The elevator stops on a floor that shouldn’t exist. Someone knocks twice.
+
+[Open the archive](https://huangkai314.github.io/chashan-night-archives/) or [play the first story](https://huangkai314.github.io/chashan-night-archives/v4/?from=memoir) in a desktop or mobile browser. The game is in **Simplified Chinese**. Progress is saved in the current browser. Expect chase scenes, sudden sounds and flashing lights.
+
+---
+
+本仓库提供网页版游戏与回忆录的发布文件。作品为非官方创作，人物、事件与校舍布局均属虚构。　[旧版留档](https://huangkai314.github.io/chashan-night-archives/legacy/)

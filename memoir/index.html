@@ -2,7 +2,19 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#191e19"><title>回忆录 · 茶山夜档</title>
+<meta name="theme-color" content="#191e19"><title>回忆录 · 茶山夜档 | Chashan Night Archives</title>
+<meta name="description" content="每一座校园都有秘密。有些秘密，只在入夜后归档。翻开回忆录，进入《第八层 · 空名册》，记录你在茶山走过的每一个夜晚。">
+<link rel="canonical" href="https://huangkai314.github.io/chashan-night-archives/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="茶山夜档 · Chashan Night Archives">
+<meta property="og:title" content="回忆录 · 茶山夜档 | Chashan Night Archives">
+<meta property="og:description" content="每一座校园都有秘密。有些秘密，只在入夜后归档。翻开回忆录，进入《第八层 · 空名册》，记录你在茶山走过的每一个夜晚。">
+<meta property="og:url" content="https://huangkai314.github.io/chashan-night-archives/">
+<meta property="og:image" content="https://huangkai314.github.io/chashan-night-archives/images/chashan-night-archives.jpg">
+<meta property="og:image:width" content="1280"><meta property="og:image:height" content="670">
+<meta property="og:image:alt" content="茶山夜档，深夜图书馆借还书处的一盏绿灯">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='5' fill='%23243830'/%3E%3Cpath d='M8 9Q14 8 20 12Q26 8 32 9V29Q26 28 20 32Q14 28 8 29ZM20 12V32' stroke='%23e4c897' stroke-width='2' fill='none'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="book.css"><script defer src="scenes.js"></script><script defer src="book.js"></script>
 </head>
@@ -41,8 +53,8 @@
 </section>
 </div>
 </main>
-<footer><div id="local"><svg><use href="#mark"/></svg><span id="notice">进度保存在本机浏览器</span></div><div class="paging"><button id="prev" aria-label="上一篇"><svg><use href="#chev"/></svg></button><span id="current"></span><i></i><span id="total"></span><button id="next" aria-label="下一篇"><svg><use href="#chev"/></svg></button></div><div id="folio">CHASHAN &nbsp; / &nbsp; NIGHT ARCHIVE</div></footer>
-<dialog id="info" aria-labelledby="instructions"><form method="dialog"><button class="close" aria-label="关闭">×</button><h2 id="instructions">关于回忆录</h2><p>点击目录切换篇章，再点照片或「进入场景」前往故事。也可以用键盘 ← → 翻页。</p><p>只统计已有网址的场景。打开链接会记为「已翻阅」，在本站《第八层》达成任一结局即自动完成。其他网站的进度不会自动同步，回来后可手动勾选「标记完成」。</p><p>收录内容与进度保存在当前浏览器。更换设备、网址来源或清除站点数据后，记录不会跟随。取消手动标记不影响游戏存档。</p><button class="primary">合上说明</button></form></dialog>
+<footer><div id="local"><svg><use href="#mark"/></svg><span id="notice">进度保存在本机浏览器</span></div><div class="paging"><button id="prev" aria-label="上一篇"><svg><use href="#chev"/></svg></button><span id="current"></span><i></i><span id="total"></span><button id="next" aria-label="下一篇"><svg><use href="#chev"/></svg></button></div><div id="folio">CHASHAN NIGHT ARCHIVES</div></footer>
+<dialog id="info" aria-labelledby="instructions"><form method="dialog"><button class="close" aria-label="关闭">×</button><h2 id="instructions">关于回忆录</h2><p>《茶山夜档》是一部虚构的校园悬疑故事集。第一篇包含追逐、突发音效和闪光。想轻松些，可以选「轻恐」，并勾选「减少闪光与晃动」。</p><p>点击目录切换篇章，再点照片或「进入场景」前往故事。也可以用键盘 ← → 翻页。</p><p>只统计已有网址的场景。打开链接会记为「已翻阅」，在本站《第八层》达成任一结局即自动完成。其他网站的进度不会自动同步，回来后可手动勾选「标记完成」。</p><p>收录内容与进度保存在当前浏览器。更换设备、网址来源或清除站点数据后，记录不会跟随。取消手动标记不影响游戏存档。</p><button class="primary">合上说明</button></form></dialog>
 <dialog id="editor" aria-labelledby="editorTitle"><form id="form"><button class="close" type="button" aria-label="关闭">×</button><h2 id="editorTitle">收录场景</h2><label>场景名<input name="name" required maxlength="20" placeholder="给这段回忆起个名字"></label><label>场景网址<input type="url" name="url" required placeholder="https://…" autocomplete="off"></label><label>地点（可选）<input name="location" maxlength="16" placeholder="茶山校区"></label><label>引言（可选）<textarea name="intro" rows="2" maxlength="56" placeholder="这一页，记下了什么？"></textarea></label><p id="message" role="status"></p><div class="row"><button type="button" id="remove">移除此页</button><button type="submit" class="primary">保存到回忆录</button></div></form></dialog>
 <dialog id="confirm"><h2>移除这段回忆？</h2><p>将清除本页的自定义内容及回忆录标记，游戏存档不受影响。</p><form method="dialog" class="row"><button value="cancel" autofocus>取消</button><button value="remove" class="primary">确认移除</button></form></dialog>
 </body></html>
