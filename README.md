@@ -3,7 +3,7 @@
 <h1 align="center">茶山夜档 · Chashan Night Archives</h1>
 
 <p align="center">
-  <strong><a href="https://huangkai314.github.io/chashan-night-archives/">翻开回忆录</a></strong>　 · 　<a href="https://huangkai314.github.io/chashan-night-archives/v4/?from=memoir&v=4.3.2">进入第一篇</a>　 · 　<a href="#english">English</a>
+  <strong><a href="https://huangkai314.github.io/chashan-night-archives/">翻开回忆录</a></strong>　 · 　<a href="https://huangkai314.github.io/chashan-night-archives/v4/?from=memoir&v=4.4.0">进入第一篇</a>　 · 　<a href="#english">English</a>
 </p>
 
 **23:58，茶山校区图书馆。** 闭馆广播响过，你按下了一楼。电梯却停在了不存在的第八层。门外传来两声轻敲。你还记得那个暗号吗？
@@ -16,7 +16,7 @@
 
 | 编号 | 篇章 | 地点 | 开放情况 |
 | :-- | :-- | :-- | :-- |
-| 01 | [第八层 · 空名册](https://huangkai314.github.io/chashan-night-archives/v4/?from=memoir&v=4.3.2) | 图书馆 | 已开放 · V4.3.2 · 四个结局 |
+| 01 | [第八层 · 空名册](https://huangkai314.github.io/chashan-night-archives/v4/?from=memoir&v=4.4.0) | 图书馆 | 已开放 · V4.4.0 · 四个结局 |
 | 02 | 雨夜来电 | 值班室 | 预留篇章 |
 | 03 | 最后一排 | 通宵自习室 | 预留篇章 |
 
@@ -42,6 +42,8 @@
 
 手机横屏时视野更宽。暂停后可以更改难度。
 
+**重恐模式**：近身突袭时走廊会突然断电，视角暂时锁定。灯光恢复后即可转身，手电需要手动重新打开。
+
 </details>
 
 ## English
@@ -50,7 +52,7 @@
 
 **Chashan Night Archives** is a collection of fictional campus mysteries. In the first story, *The Eighth Floor*, the library closes at 11:58 p.m. You press the button for the ground floor. The elevator stops on a floor that shouldn’t exist. Someone knocks twice.
 
-[Open the archive](https://huangkai314.github.io/chashan-night-archives/) or [play the first story](https://huangkai314.github.io/chashan-night-archives/v4/?from=memoir&v=4.3.2) in a desktop or mobile browser. The game is in **Simplified Chinese**. Progress is saved in the current browser. Expect chase scenes, sudden sounds and flashing lights.
+[Open the archive](https://huangkai314.github.io/chashan-night-archives/) or [play the first story](https://huangkai314.github.io/chashan-night-archives/v4/?from=memoir&v=4.4.0) in a desktop or mobile browser. The game is in **Simplified Chinese**. Progress is saved in the current browser. Expect chase scenes, sudden sounds and flashing lights.
 
 ---
 
