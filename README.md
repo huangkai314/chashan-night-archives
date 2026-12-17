@@ -3,7 +3,7 @@
 <h1 align="center">茶山夜档 · Chashan Night Archives</h1>
 
 <p align="center">
-  <strong><a href="https://huangkai314.github.io/chashan-night-archives/">翻开回忆录</a></strong>　 · 　<a href="https://huangkai314.github.io/chashan-night-archives/v4/?from=memoir&v=4.5.0">进入第一篇</a>　 · 　<a href="#english">English</a>
+  <strong><a href="https://huangkai314.github.io/chashan-night-archives/">翻开回忆录</a></strong>　 · 　<a href="https://huangkai314.github.io/chashan-night-archives/v4/?from=memoir&v=4.6.0">进入第一篇</a>　 · 　<a href="#english">English</a>
 </p>
 
 **23:58，茶山校区图书馆。** 闭馆广播响过，你按下了一楼。电梯却停在了不存在的第八层。门外传来两声轻敲。你还记得那个暗号吗？
@@ -16,7 +16,7 @@
 
 | 编号 | 篇章 | 地点 | 开放情况 |
 | :-- | :-- | :-- | :-- |
-| 01 | [第八层 · 空名册](https://huangkai314.github.io/chashan-night-archives/v4/?from=memoir&v=4.5.0) | 图书馆 | 已开放 · V4.5.0 · 四个结局 |
+| 01 | [第八层 · 空名册](https://huangkai314.github.io/chashan-night-archives/v4/?from=memoir&v=4.6.0) | 图书馆 | 已开放 · V4.6.0 · 四个结局 |
 | 02 | 雨夜来电 | 值班室 | 预留篇章 |
 | 03 | 最后一排 | 通宵自习室 | 预留篇章 |
 
@@ -40,9 +40,9 @@
 | 地图与笔记 | `Tab` | 点右上角的笔记按钮 |
 | 暂停 | `Esc` 或 `P` | 点暂停按钮 |
 
-手机横屏时视野更宽。暂停后可以更改难度。
+手机横屏时视野更宽。暂停后可以更改难度。三个难度都有喘息声，奔跑、受惊和追逐时呼吸会变急，播放剧情对白时音量会降低。
 
-**重恐模式**中，远处的人影会突然消失。近身突袭有三种形式，包括三次闪灯逼近、长发遮面和正脸突袭。断电期间视角暂时锁定，恢复供电后即可转身，手电需要手动重新打开。勾选「减少闪光与晃动」可跳过三次闪灯。
+**重恐模式**中，远处的人影会突然消失。近身突袭有三种形式，包括三次闪灯逼近、长发遮面和正脸突袭。探索期间近身突袭的间隔更长。长发遮面和正脸突袭时，应急灯会照出暗红的走廊，镜头短暂震动。断电期间视角暂时锁定，恢复供电后即可转身，手电需要手动重新打开。勾选「减少闪光与晃动」可跳过三次闪灯、红光和镜头震动。
 
 </details>
 
@@ -52,7 +52,7 @@
 
 **Chashan Night Archives** is a collection of fictional campus mysteries. In the first story, *The Eighth Floor*, the library closes at 11:58 p.m. You press the button for the ground floor. The elevator stops on a floor that shouldn’t exist. Someone knocks twice.
 
-[Open the archive](https://huangkai314.github.io/chashan-night-archives/) or [play the first story](https://huangkai314.github.io/chashan-night-archives/v4/?from=memoir&v=4.5.0) in a desktop or mobile browser. The game is in **Simplified Chinese**. Progress is saved in the current browser. Expect chase scenes, sudden sounds and flashing lights.
+[Open the archive](https://huangkai314.github.io/chashan-night-archives/) or [play the first story](https://huangkai314.github.io/chashan-night-archives/v4/?from=memoir&v=4.6.0) in a desktop or mobile browser. The game is in **Simplified Chinese**. Progress is saved in the current browser. Expect chase scenes, sudden sounds and flashing lights.
 
 ---
 
