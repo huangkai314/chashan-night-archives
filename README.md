@@ -12,6 +12,35 @@
 
 > **第一次值夜班？** 建议选择「轻恐」，勾选「减少闪光与晃动」，并调低音量。轻恐仍有追逐和突发音效。只想看看故事目录，可以先打开回忆录，游戏不会自动开始。
 
+## 下载到本地游玩
+
+不想等待网页加载，或想保留一份本地游戏，可以使用 Git 下载发布文件。
+
+### 方式一：直接在线游玩（推荐）
+
+无需安装任何软件，打开 [茶山夜档回忆录](https://huangkai314.github.io/chashan-night-archives/) 即可。也可以直接打开 [第一篇《第八层 · 空名册》](https://huangkai314.github.io/chashan-night-archives/v4/?from=memoir&v=4.6.0)。电脑和手机浏览器都支持。
+
+### 方式二：Git clone 后本地游玩
+
+1. 安装 [Git](https://git-scm.com/downloads) 和 [Python 3](https://www.python.org/downloads/)。
+2. 在 PowerShell 或命令提示符中运行：
+
+   ```powershell
+   git clone https://github.com/huangkai314/chashan-night-archives.git
+   cd chashan-night-archives
+   ```
+
+3. 双击仓库里的 **`启动本地游戏.cmd`**。它会自动启动本地服务器，并在浏览器中打开回忆录。
+4. 游玩期间不要关闭弹出的服务器窗口；结束时按 `Ctrl+C`，或直接关闭服务器窗口。
+
+启动器只监听本机地址，不会把电脑上的游戏文件公开给局域网内其他设备。
+
+### 方式三：Download ZIP
+
+不熟悉 Git 的用户可以在 GitHub 页面点击 **Code → Download ZIP**，解压后双击 **`启动本地游戏.cmd`**。这种方式以后更新需要重新下载 ZIP；使用 `git clone` 的用户可以在仓库目录运行 `git pull` 更新。
+
+> 本地启动器需要 Windows、Python 3 和浏览器。若没有安装 Python 3，仍然可以使用上面的在线 HTML 版本，不需要下载或安装任何东西。
+
 ## 夜档目录
 
 | 编号 | 篇章 | 地点 | 开放情况 |
@@ -52,7 +81,7 @@
 
 **Chashan Night Archives** is a collection of fictional campus mysteries. In the first story, *The Eighth Floor*, the library closes at 11:58 p.m. You press the button for the ground floor. The elevator stops on a floor that shouldn’t exist. Someone knocks twice.
 
-[Open the archive](https://huangkai314.github.io/chashan-night-archives/) or [play the first story](https://huangkai314.github.io/chashan-night-archives/v4/?from=memoir&v=4.6.0) in a desktop or mobile browser. The game is in **Simplified Chinese**. Progress is saved in the current browser. Expect chase scenes, sudden sounds and flashing lights.
+[Open the archive](https://huangkai314.github.io/chashan-night-archives/) or [play the first story](https://huangkai314.github.io/chashan-night-archives/v4/?from=memoir&v=4.6.0) in a desktop or mobile browser. The game is in **Simplified Chinese**. Progress is saved in the current browser. Expect chase scenes, sudden sounds and flashing lights. For a local Windows copy, clone the repository and run `启动本地游戏.cmd`; the online HTML version remains available without Git or Python.
 
 ---
 
